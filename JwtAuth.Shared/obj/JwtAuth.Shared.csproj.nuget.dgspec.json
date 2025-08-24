@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "F:\\JWT-Chatgpt\\JwtAuth.Shared\\JwtAuth.Shared.csproj": {}
+    "F:\\JWT\\JwtAuth.Shared\\JwtAuth.Shared.csproj": {}
   },
   "projects": {
-    "F:\\JWT-Chatgpt\\JwtAuth.Shared\\JwtAuth.Shared.csproj": {
+    "F:\\JWT\\JwtAuth.Shared\\JwtAuth.Shared.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "F:\\JWT-Chatgpt\\JwtAuth.Shared\\JwtAuth.Shared.csproj",
+        "projectUniqueName": "F:\\JWT\\JwtAuth.Shared\\JwtAuth.Shared.csproj",
         "projectName": "JwtAuth.Shared",
-        "projectPath": "F:\\JWT-Chatgpt\\JwtAuth.Shared\\JwtAuth.Shared.csproj",
+        "projectPath": "F:\\JWT\\JwtAuth.Shared\\JwtAuth.Shared.csproj",
         "packagesPath": "C:\\Users\\HP\\.nuget\\packages\\",
-        "outputPath": "F:\\JWT-Chatgpt\\JwtAuth.Shared\\obj\\",
+        "outputPath": "F:\\JWT\\JwtAuth.Shared\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"

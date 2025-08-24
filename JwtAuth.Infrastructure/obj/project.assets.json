@@ -33,11 +33,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "F:\\JWT-Chatgpt\\JwtAuth.Infrastructure\\JwtAuth.Infrastructure.csproj",
+      "projectUniqueName": "F:\\JWT\\JwtAuth.Infrastructure\\JwtAuth.Infrastructure.csproj",
       "projectName": "JwtAuth.Infrastructure",
-      "projectPath": "F:\\JWT-Chatgpt\\JwtAuth.Infrastructure\\JwtAuth.Infrastructure.csproj",
+      "projectPath": "F:\\JWT\\JwtAuth.Infrastructure\\JwtAuth.Infrastructure.csproj",
       "packagesPath": "C:\\Users\\HP\\.nuget\\packages\\",
-      "outputPath": "F:\\JWT-Chatgpt\\JwtAuth.Infrastructure\\obj\\",
+      "outputPath": "F:\\JWT\\JwtAuth.Infrastructure\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -58,8 +58,8 @@
         "net9.0": {
           "targetAlias": "net9.0",
           "projectReferences": {
-            "F:\\JWT-Chatgpt\\JwtAuth.Shared\\JwtAuth.Shared.csproj": {
-              "projectPath": "F:\\JWT-Chatgpt\\JwtAuth.Shared\\JwtAuth.Shared.csproj"
+            "F:\\JWT\\JwtAuth.Shared\\JwtAuth.Shared.csproj": {
+              "projectPath": "F:\\JWT\\JwtAuth.Shared\\JwtAuth.Shared.csproj"
             }
           }
         }

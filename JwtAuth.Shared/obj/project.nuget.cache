@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "sJXN/y5dHgk=",
+  "dgSpecHash": "dtkI+YKxXSg=",
   "success": true,
-  "projectFilePath": "F:\\JWT-Chatgpt\\JwtAuth.Shared\\JwtAuth.Shared.csproj",
+  "projectFilePath": "F:\\JWT\\JwtAuth.Shared\\JwtAuth.Shared.csproj",
   "expectedPackageFiles": [],
   "logs": []
 }
